@@ -4,7 +4,7 @@
 
 Реализовать UI-автотест формы авторизации TestBoard с помощью JavaScript и Playwright.
 
-**Файл теста:** `empty-login.spec.js`
+**Файл теста:** `practice/login.spec.js` (после переноса на Page Object)
 
 ## Проверяемый сценарий
 
@@ -29,7 +29,7 @@ Playwright успешно нашёл элемент `[data-marker="email-error"]
 
 Это намеренная ошибка в ожидании теста, а не дефект приложения.
 
-![Намеренное падение теста](screenshots/test-failed.png)
+[Исторический скриншот](https://github.com/ezramaer/web-tests-student/blob/9ff5d264676091cc1daec56a3f1688d1fa78c7ee/tests/screenshots/test-failed.png)
 
 ### 2. Исправление ошибки — PASS
 
@@ -37,7 +37,7 @@ Playwright успешно нашёл элемент `[data-marker="email-error"]
 
 **Результат:** `1 passed`.
 
-![Успешный запуск теста](screenshots/test-passed.png)
+[Исторический скриншот](https://github.com/ezramaer/web-tests-student/blob/9ff5d264676091cc1daec56a3f1688d1fa78c7ee/tests/screenshots/test-passed.png)
 
 ## Запуск теста
 

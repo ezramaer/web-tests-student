@@ -12,3 +12,6 @@ playwright/.auth/
 *.log
 *.zip
 .idea/
+# Локальные скриншоты и отчёты прогонов
+tests/screenshots/
+docs/test-report*.png
