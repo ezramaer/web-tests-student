@@ -4,6 +4,7 @@ export class BasePage {
   }
 
   async open(path = '/') {
-    await this.page.goto(path);
+    // Готовность нужных элементов проверяется локаторами и expect в тестах.
+    await this.page.goto(path, { waitUntil: 'domcontentloaded' });
   }
 }
