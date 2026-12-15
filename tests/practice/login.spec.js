@@ -24,11 +24,10 @@ test('Пустая форма', async ({ page }) => {
 });
 
 test('Вход через API', async ({ authedPage }) => {
-  // Arrange: фикстура подготовила авторизацию до первого перехода.
+  // Arrange: авторизованная страница подготовлена фикстурой.
   const { email } = loadCredentials();
   const main = new MainPage(authedPage);
   const profile = new ProfilePage(authedPage);
-  await main.open();
 
   // Act
   await main.openProfile();

@@ -8,7 +8,7 @@ export const test = base.extend({
   },
   authedPage: async ({ sellerAuth, page }, use) => {
     await applyAuthToLocalStorage(page, sellerAuth);
-    // Первый переход выполняет сам тест: не загружаем каталог перед каждой формой.
+    await page.goto('/');
     await use(page);
   },
 });
